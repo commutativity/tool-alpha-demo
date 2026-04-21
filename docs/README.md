@@ -11,3 +11,7 @@ Tool Alpha uses a central shared documentation set for common onboarding, access
 ## Shared Docs
 
 See [shared docs index](shared-docs/docs/index.md).
+
+## Current Shared Docs Baseline
+
+This repository has already adopted the newer shared docs release that adds `access-guide.md`.
